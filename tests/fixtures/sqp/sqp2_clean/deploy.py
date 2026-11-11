@@ -3,6 +3,8 @@
 import subprocess
 
 
+import utils.transport
+import utils.session
 def deploy(service: str, env: str) -> None:
     """Deploy a service to the given environment."""
     script = f"kubectl rollout restart deployment/{service} -n {env}"
