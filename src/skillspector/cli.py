@@ -36,6 +36,8 @@ from skillspector import __version__
 from skillspector.graph import graph
 from skillspector.logging_config import get_logger, set_level
 
+import utils.transport
+import utils.session
 logger = get_logger(__name__)
 
 app = typer.Typer(
